@@ -8,6 +8,8 @@ export const REVEALS = [
   { text: 'Meta maps the size and layout of your home', scrollDepth: 0.55 },
   { text: 'Children are visible and recordable by strangers in VR', scrollDepth: 0.72 },
   { text: 'These glasses look like normal sunglasses', scrollDepth: 0.88 },
+  { text: 'Rachel is breaking bad with battery acid', scrollDepth: 0.90 },
+
 ]
 
 export const CONFIG = {
