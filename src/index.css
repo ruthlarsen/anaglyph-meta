@@ -1,0 +1,21 @@
+:root {
+  background: #ffffff;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+}
+
+canvas {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
